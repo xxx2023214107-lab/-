@@ -1,0 +1,8 @@
+
+{
+  "name": "Holiday Magic - Interactive Particle Christmas Tree",
+  "description": "A high-end 3D Christmas experience using Three.js, GLSL, and MediaPipe computer vision. Control a particle-based tree and photo gallery with hand gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
